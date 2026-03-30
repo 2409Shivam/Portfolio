@@ -1,0 +1,20 @@
+.custom-navbar {
+  background: rgba(15, 12, 41, 0.9);
+  backdrop-filter: blur(10px);
+  padding: 10px 0;
+}
+
+.navbar-brand {
+  color: #c4b5fd !important;
+  font-weight: bold;
+}
+
+.nav-link {
+  color: #c4b5fd !important;
+  margin-left: 15px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #fff !important;
+}
