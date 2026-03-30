@@ -1,1 +1,31 @@
-<p>projects works!</p>
+<section class="projects-section">
+  <div class="container">
+
+    <h2 class="section-title text-center mb-5">Projects</h2>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4" *ngFor="let project of projects">
+
+        <div class="project-card h-100">
+
+          <h5 class="project-title">{{ project.title }}</h5>
+
+          <p class="project-desc">
+            {{ project.description }}
+          </p>
+
+          <div class="tech-stack">
+            <span class="tech" *ngFor="let tech of project.tech">
+              {{ tech }}
+            </span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>

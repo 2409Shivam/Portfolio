@@ -1,0 +1,39 @@
+.contact-section {
+  min-height: 100vh;
+  padding: clamp(60px, 8vh, 120px) 20px;
+  background: #0f172a;
+  color: white;
+}
+
+/* TITLE */
+.section-title {
+  color: #a78bfa;
+}
+
+.contact-subtitle {
+  color: #cbd5f5;
+}
+
+/* CARD */
+.contact-card {
+  background: #020617;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+  border: 1px solid transparent;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  border: 1px solid #8b5cf6;
+}
+
+/* LINKS */
+.contact-card a {
+  color: #c4b5fd;
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  color: #fff;
+}

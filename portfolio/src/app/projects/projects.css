@@ -1,0 +1,54 @@
+.projects-section {
+  min-height: 100vh;
+  padding: clamp(60px, 8vh, 120px) 20px;
+  background: #020617;
+  color: white;
+}
+
+/* TITLE */
+.section-title {
+  color: #a78bfa;
+  font-size: 2rem;
+}
+
+/* CARD */
+.project-card {
+  background: #0f172a;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border: 1px solid #8b5cf6;
+}
+
+/* TEXT */
+.project-title {
+  color: #c4b5fd;
+  margin-bottom: 10px;
+}
+
+.project-desc {
+  color: #cbd5f5;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+/* TECH TAGS */
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tech {
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  border-radius: 15px;
+  background: rgba(139, 92, 246, 0.2);
+  color: #c4b5fd;
+  border: 1px solid #8b5cf6;
+}
